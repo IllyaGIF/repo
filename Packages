@@ -9,10 +9,10 @@ Author: IllyaGIF
 Icon: https://illyagif-repo.pages.dev/core.png
 Description: VPN for the whole phone: WARP, VLESS, Tor and blocking bypass.
 Filename: debs/Core_0.1_iphoneos-arm64.deb
-Size: 10113334
-MD5sum: a629f13ed52dc5b08ae2dd08fccdb7f0
-SHA1: f8241330595f09e2e91147e27a311346d2738a45
-SHA256: f187e3d98e4e6b754a6f0a304cf18ce5aa8a962695b65a9a3dbe514ae38ac036
+Size: 10154668
+MD5sum: 35eaa5d35c98e011016574d879450f8d
+SHA1: b0447c2c78002d5731915ec5a334fd31c3841be8
+SHA256: 156547bada9405af5ab26e8eec44e0aae31c6fda19de84306406ef1948daef46
 
 Package: dev.illyagif.onegramcore
 Name: Core
@@ -25,10 +25,10 @@ Author: IllyaGIF
 Icon: https://illyagif-repo.pages.dev/core.png
 Description: VPN for the whole phone: WARP, VLESS, Tor and blocking bypass.
 Filename: debs/Core_0.1_iphoneos-arm.deb
-Size: 19613500
-MD5sum: f6b7b2e48018e810a1fce55f67287f22
-SHA1: 297483ae51d9afea2f77e591eb765978e0957a27
-SHA256: dc4cb3a6d013f45a3e21b11878ab36c060e83c20d4608973510981cecae89a60
+Size: 19700324
+MD5sum: 6c2ae450ede89c6f5822c62f23cf09ae
+SHA1: e5ec55b74fd3312a9379611cde264b66bcf96acc
+SHA256: 336143a1a9ade9dfffbfeaa63c413aefc723b83a7e14b5bc4b056c28c2a52b7f
 
 Package: com.dante.internetfixer
 Name: Dante
