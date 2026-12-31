@@ -1,0 +1,6 @@
+core-update 1
+version 0.1
+build 66
+package iphoneos-arm Core_0.1_iphoneos-arm.deb 19700324 336143a1a9ade9dfffbfeaa63c413aefc723b83a7e14b5bc4b056c28c2a52b7f
+package iphoneos-arm64 Core_0.1_iphoneos-arm64.deb 10154668 156547bada9405af5ab26e8eec44e0aae31c6fda19de84306406ef1948daef46
+signature 05d176234cdb473c37ac6837b8abfda087a3a2dfe74bcee3bd73229099e3fcaf2b0a2c452530c8964ba39d335b5acb15f6f9cafc3d6b62e140242f5a9f1ea205
