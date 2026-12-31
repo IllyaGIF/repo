@@ -46,33 +46,33 @@ SHA256: 9beec8b005e8ae6118fd12a8ab156ea05ec4c3e4c445da0077eee51df13bf662
 
 Package: dev.illyagif.onegram
 Name: Onegram
-Version: 1.6.1-161
+Version: 1.6.1-162
 Architecture: iphoneos-arm64
 Description: Telegram client for iOS 2 and newer
 Maintainer: IllyaGIF
 Author: IllyaGIF
 Section: Networking
 Depends: firmware (>= 15.0), uikittools
-Filename: debs/onegram_1.6.1-161_iphoneos-arm64.deb
-Size: 97724332
-MD5sum: 91f44a09bcf423169a5aa451f6af8d25
-SHA1: 023cdb3facdec0697950f8b94ee75ed2a70f736d
-SHA256: c266a6fb4140b120d36ccbbce34fcd5033b7fc440f3b201c0741c272f43706c1
+Filename: debs/onegram_1.6.1-162_iphoneos-arm64.deb
+Size: 97478146
+MD5sum: 61af34af345d1106bd3832e1fa90eb76
+SHA1: 287e552d10ca15c8618a295756c3880542e0fcfc
+SHA256: e969cac3f08b431f7c2c4af6fa829368467cc9fd6f4a960f29e797988e730d88
 
 Package: dev.illyagif.onegram
 Name: Onegram
-Version: 1.6.1-161
+Version: 1.6.1-162
 Architecture: iphoneos-arm
 Description: Telegram client for iOS 2 and newer
 Maintainer: IllyaGIF
 Author: IllyaGIF
 Section: Networking
 Depends: firmware (>= 2.0), uikittools
-Filename: debs/onegram_1.6.1-161_iphoneos-arm.deb
-Size: 161136200
-MD5sum: 341be8e69d2b261f93c3d6227dcd2bad
-SHA1: 87fdcbbc8df40d911975c1437e84a65bb38fa6f6
-SHA256: 8a4c6735f2b58308ac2db36d055166880bc2fceba53be87144402490c86c8e3e
+Filename: debs/onegram_1.6.1-162_iphoneos-arm.deb
+Size: 160906496
+MD5sum: 509c887ef25ef075dbc9d0769cb23778
+SHA1: df67c5dd3b51c2224cabbdaa9b19bb3c85b6e2a9
+SHA256: 79e47b753d5ebf7c17734fa9f6679282ef7c6088da99e1a6aee7ca832f4f3ee9
 
 Package: dev.illyagif.onegramd
 Name: Onegram Helper
