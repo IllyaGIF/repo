@@ -1,3 +1,35 @@
+Package: dev.illyagif.onegramcore
+Name: Core
+Version: 0.1
+Architecture: iphoneos-arm64
+Section: Networking
+Depends: firmware (>= 15.0)
+Maintainer: IllyaGIF
+Author: IllyaGIF
+Icon: https://illyagif-repo.pages.dev/core.png
+Description: VPN for the whole phone: WARP, VLESS, Tor and blocking bypass.
+Filename: debs/Core_0.1_iphoneos-arm64.deb
+Size: 10113318
+MD5sum: b1534bd1017433f58d6374b353a86cd4
+SHA1: 0e73220ef6bd290eb0f9d201bf97ffa1d259e96f
+SHA256: daa6188cc4e6e3caf7047765cd5c4be7f59094894d97b0135c99f97423fc7891
+
+Package: dev.illyagif.onegramcore
+Name: Core
+Version: 0.1
+Architecture: iphoneos-arm
+Section: Networking
+Depends: firmware (>= 4.3)
+Maintainer: IllyaGIF
+Author: IllyaGIF
+Icon: https://illyagif-repo.pages.dev/core.png
+Description: VPN for the whole phone: WARP, VLESS, Tor and blocking bypass.
+Filename: debs/Core_0.1_iphoneos-arm.deb
+Size: 19613306
+MD5sum: b9b08fba7f869ad6b211c99c2fcd6247
+SHA1: 107e4016444c0f0f50a8e151dfb7fe3f382c9d86
+SHA256: f7ec302779b4f303119e34ae34fb91414463852531f61b9867cc2abc4c7f2cd5
+
 Package: com.dante.internetfixer
 Name: Dante
 Version: 1.2
