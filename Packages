@@ -30,6 +30,22 @@ MD5sum: 867d492cef46c7bc5855c8ffd8facc58
 SHA1: 061fbb4da55b26d0337d351a5df724ff9fc31885
 SHA256: f416bf7a5daa1afe15a005994438af4ca977dfe65f8ef4aaf650136b599f5403
 
+Package: com.summit.manager
+Name: Summit
+Section: Packaging
+Description: Package manager for iOS
+Maintainer: Summit
+Author: Summit
+Depends: firmware (>= 2.0), firmware (<< 11.0), bash, dpkg, uikittools
+Architecture: iphoneos-arm
+Version: 0.12.1
+Installed-Size: 8432
+Filename: debs/Summit_0.12.1_iphoneos-arm.deb
+Size: 3775944
+MD5sum: 3e5a5304d2d79f7bf03f6671fe4d0062
+SHA1: ae638c1ce764c31eb415a8f430d17faffee887e0
+SHA256: 570775f018ea7a4d6d045dd8b68a4f6bff3ce62382745589e5201a3ec4dbe707
+
 Package: com.dante.internetfixer
 Name: Dante
 Version: 1.2
