@@ -38,13 +38,13 @@ Maintainer: Summit
 Author: Summit
 Depends: firmware (>= 2.0), firmware (<< 11.0), bash, dpkg, uikittools
 Architecture: iphoneos-arm
-Version: 0.12.1
-Installed-Size: 8432
-Filename: debs/Summit_0.12.1_iphoneos-arm.deb
-Size: 3775944
-MD5sum: 3e5a5304d2d79f7bf03f6671fe4d0062
-SHA1: ae638c1ce764c31eb415a8f430d17faffee887e0
-SHA256: 570775f018ea7a4d6d045dd8b68a4f6bff3ce62382745589e5201a3ec4dbe707
+Version: 0.27.1
+Installed-Size: 15344
+Filename: debs/Summit_0.27.1_iphoneos-arm.deb
+Size: 7083046
+MD5sum: 10392621fc46a19f8c3dc31857b04f07
+SHA1: dd1b391109478b4ae0fd325ac00f3bf4ccebca5b
+SHA256: c9fd1b1eabb619bfe75cfc1ce7037ba260135b9c2d9956102c595d219de151bb
 
 Package: com.dante.internetfixer
 Name: Dante
